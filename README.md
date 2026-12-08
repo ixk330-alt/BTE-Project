@@ -2,7 +2,7 @@
 
 A Python app for a restaurant. Customers place dine-in or delivery orders, and a Pandas report analyzes the sales.
 
-Built by: Julia Meletti & Ibha Khosa
+Built by: Julia Melatti & Ibha Khosa
 
 ## Features
 - **Menu** of food and drinks
